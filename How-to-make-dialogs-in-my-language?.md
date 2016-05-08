@@ -1,1 +1,0 @@
-This page will describe how to translate the graphical interface of Perl Executing Browser.

@@ -1,0 +1,1 @@
+This page will describe how to make Alert, Confirm and Prompt JavaScript dialogs in any language in Perl Executing Browser.
