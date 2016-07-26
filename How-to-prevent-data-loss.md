@@ -1,1 +1,0 @@
-This page will describe how to prevent losing data entered by the user in an application based on Perl Executing Browser.
