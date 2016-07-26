@@ -1,1 +1,0 @@
-This page will describe compile-time dependencies of Perl Executing Browser.
