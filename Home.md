@@ -1,1 +1,1 @@
-Welcome to the Perl Executing Browser wiki!
+Perl Executing Browser Wiki placeholder
